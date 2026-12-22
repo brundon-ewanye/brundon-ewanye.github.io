@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1233"/><stop offset="1" stop-color="#101d52"/></linearGradient><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#8c9bff"/><stop offset="1" stop-color="#4cc9f0"/></linearGradient><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4cc9f0"/></marker></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<circle cx="1050" cy="80" r="220" fill="#4cc9f0" opacity=".07"/><circle cx="120" cy="560" r="200" fill="#8c9bff" opacity=".08"/>
+<text x="60" y="84" font-size="22" fill="#9aa5d8" letter-spacing="6">ARCHITECTURE</text>
+<text x="60" y="140" font-size="44" fill="#e8ebff" font-style="italic">Réseau multi-sites sécurisé</text>
+<text x="60" y="180" font-size="22" fill="#9aa5d8">Proxmox, pfSense, Active Directory, PRA testé</text>
+<rect x="60" y="365" width="176" height="90" rx="18" fill="#0d1432" stroke="#3a4780" stroke-width="2"/>
+<text x="148" y="403" font-size="22" fill="#e8ebff" text-anchor="middle">Site A</text>
+<text x="148" y="429" font-size="17" fill="#9aa5d8" text-anchor="middle">Proxmox</text>
+<line x1="242" y1="410" x2="278" y2="410" stroke="url(#a)" stroke-width="3" marker-end="url(#m)"/>
+<rect x="286" y="365" width="176" height="90" rx="18" fill="#0d1432" stroke="#3a4780" stroke-width="2"/>
+<text x="374" y="403" font-size="22" fill="#e8ebff" text-anchor="middle">pfSense</text>
+<text x="374" y="429" font-size="17" fill="#9aa5d8" text-anchor="middle">pare-feu</text>
+<line x1="468" y1="410" x2="504" y2="410" stroke="url(#a)" stroke-width="3" marker-end="url(#m)"/>
+<rect x="512" y="365" width="176" height="90" rx="18" fill="#0d1432" stroke="#3a4780" stroke-width="2"/>
+<text x="600" y="417" font-size="22" fill="#e8ebff" text-anchor="middle">Tunnel VPN</text>
+<line x1="694" y1="410" x2="730" y2="410" stroke="url(#a)" stroke-width="3" marker-end="url(#m)"/>
+<rect x="738" y="365" width="176" height="90" rx="18" fill="#0d1432" stroke="#3a4780" stroke-width="2"/>
+<text x="826" y="403" font-size="22" fill="#e8ebff" text-anchor="middle">pfSense</text>
+<text x="826" y="429" font-size="17" fill="#9aa5d8" text-anchor="middle">pare-feu</text>
+<line x1="920" y1="410" x2="956" y2="410" stroke="url(#a)" stroke-width="3" marker-end="url(#m)"/>
+<rect x="964" y="365" width="176" height="90" rx="18" fill="#0d1432" stroke="#3a4780" stroke-width="2"/>
+<text x="1052" y="403" font-size="22" fill="#e8ebff" text-anchor="middle">Site B</text>
+<text x="1052" y="429" font-size="17" fill="#9aa5d8" text-anchor="middle">Proxmox</text>
+</svg>
