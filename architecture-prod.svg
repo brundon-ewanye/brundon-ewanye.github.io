@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1010" role="img" aria-labelledby="t d">
+  <title id="t">Architecture de ma production</title>
+  <desc id="d">Le chemin d'une requête : visiteur, front de la plateforme, tunnel privé, puis sur mon serveur nginx, ModSecurity, CrowdSec et le portfolio. L'administration passe par un poste, un VPN et SSH par clé.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#475569"/></marker>
+    <marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker>
+    <style>
+      text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#0f172a}
+      .h{font-size:22px;font-weight:700}
+      .s{font-size:13px;fill:#475569}
+      .b{font-size:16px;font-weight:700}
+      .m{font-size:12.5px;fill:#475569}
+      .l{font-size:12px;fill:#475569;font-style:italic}
+      .w{fill:#fff}
+      .wm{fill:#e0e7ff;font-size:13px}
+    </style>
+  </defs>
+  <rect width="640" height="1010" rx="20" fill="#f8fafc"/>
+  <text x="320" y="42" text-anchor="middle" class="h">Le chemin d'une requête</text>
+  <text x="320" y="64" text-anchor="middle" class="s">du visiteur jusqu'à la page, et par où j'administre</text>
+
+  <rect x="190" y="90" width="260" height="56" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="320" y="114" text-anchor="middle" class="b">Visiteur</text>
+  <text x="320" y="133" text-anchor="middle" class="m">navigateur · connexion HTTPS</text>
+
+  <line x1="320" y1="146" x2="320" y2="178" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+  <text x="334" y="167" class="l">brundonewanye.fr</text>
+
+  <rect x="150" y="180" width="340" height="70" rx="12" fill="#fff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="320" y="206" text-anchor="middle" class="b">Front de la plateforme</text>
+  <text x="320" y="226" text-anchor="middle" class="m">aiguille la connexion HTTPS</text>
+  <text x="320" y="242" text-anchor="middle" class="m">sans pouvoir la lire</text>
+
+  <line x1="320" y1="250" x2="320" y2="282" stroke="#475569" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+  <text x="334" y="271" class="l">tunnel privé · adresse réelle conservée</text>
+
+  <rect x="40" y="284" width="560" height="480" rx="18" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="68" y="314" class="b" style="fill:#3730a3">Mon serveur de production</text>
+  <text x="68" y="332" class="m">machine Debian dédiée · quatre couches avant la page</text>
+
+  <g>
+    <rect x="70" y="350" width="500" height="78" rx="12" fill="#fff" stroke="#6366f1" stroke-width="1.5"/>
+    <circle cx="106" cy="389" r="16" fill="#4f46e5"/><text x="106" y="395" text-anchor="middle" class="w b" style="font-size:15px">1</text>
+    <text x="138" y="380" class="b">nginx · HTTPS</text>
+    <text x="138" y="400" class="m">Déchiffre la connexion, en-têtes de sécurité (note A+)</text>
+    <text x="138" y="416" class="m">HSTS 1 an, politique de contenu stricte</text>
+  </g>
+  <line x1="320" y1="428" x2="320" y2="450" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+  <g>
+    <rect x="70" y="452" width="500" height="78" rx="12" fill="#fff" stroke="#6366f1" stroke-width="1.5"/>
+    <circle cx="106" cy="491" r="16" fill="#4f46e5"/><text x="106" y="497" text-anchor="middle" class="w b" style="font-size:15px">2</text>
+    <text x="138" y="482" class="b">ModSecurity · pare-feu applicatif</text>
+    <text x="138" y="502" class="m">914 règles OWASP lisent chaque requête :</text>
+    <text x="138" y="518" class="m">injection SQL, XSS, lecture de fichiers → refus 403</text>
+  </g>
+  <line x1="320" y1="530" x2="320" y2="552" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+  <g>
+    <rect x="70" y="554" width="500" height="78" rx="12" fill="#fff" stroke="#6366f1" stroke-width="1.5"/>
+    <circle cx="106" cy="593" r="16" fill="#4f46e5"/><text x="106" y="599" text-anchor="middle" class="w b" style="font-size:15px">3</text>
+    <text x="138" y="584" class="b">CrowdSec · videur automatique</text>
+    <text x="138" y="604" class="m">Un blocage de ModSecurity suffit : l'adresse est</text>
+    <text x="138" y="620" class="m">bannie 4 heures (sauf mon réseau privé)</text>
+  </g>
+  <line x1="320" y1="632" x2="320" y2="654" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+  <g>
+    <rect x="70" y="656" width="500" height="78" rx="12" fill="#4f46e5"/>
+    <circle cx="106" cy="695" r="16" fill="#fff"/><text x="106" y="701" text-anchor="middle" class="b" style="font-size:15px;fill:#3730a3">4</text>
+    <text x="138" y="686" class="b w">Portfolio · pages statiques</text>
+    <text x="138" y="706" class="wm">Seule une requête propre arrive jusqu'ici</text>
+    <text x="138" y="722" class="wm">Rien à pirater : pas de base de données</text>
+  </g>
+
+  <line x1="506" y1="852" x2="506" y2="768" stroke="#0f766e" stroke-width="2.5" marker-end="url(#at)"/>
+
+  <rect x="40" y="796" width="560" height="190" rx="18" fill="#f0fdfa" stroke="#0f766e" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="68" y="826" class="b" style="fill:#115e59">Administration : une seule porte</text>
+  <rect x="64" y="852" width="140" height="60" rx="12" fill="#fff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="134" y="878" text-anchor="middle" class="b" style="font-size:15px">Mon poste</text>
+  <text x="134" y="896" text-anchor="middle" class="m">clé personnelle</text>
+  <line x1="204" y1="882" x2="248" y2="882" stroke="#0f766e" stroke-width="2.5" marker-end="url(#at)"/>
+  <rect x="250" y="852" width="140" height="60" rx="12" fill="#fff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="320" y="878" text-anchor="middle" class="b" style="font-size:15px">Réseau privé</text>
+  <text x="320" y="896" text-anchor="middle" class="m">VPN</text>
+  <line x1="390" y1="882" x2="434" y2="882" stroke="#0f766e" stroke-width="2.5" marker-end="url(#at)"/>
+  <rect x="436" y="852" width="140" height="60" rx="12" fill="#fff" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="506" y="878" text-anchor="middle" class="b" style="font-size:15px">SSH par clé</text>
+  <text x="506" y="896" text-anchor="middle" class="m">sans mot de passe</text>
+  <text x="68" y="946" class="m">Connexion « root » interdite · liste de comptes restreinte</text>
+  <text x="68" y="966" class="m">+ un terminal de secours de la plateforme, au cas où</text>
+</svg>

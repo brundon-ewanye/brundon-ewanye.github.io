@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio - Brundon Ewanye</title>
+<meta name="description" content="Portfolio de Brundon Ewanye, administrateur d'infrastructures sécurisées et DevSecOps junior, en recherche d'alternance.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a id="top"></a>
+<nav>
+  <a class="brand" href="#top">be<span>_</span></a>
+  <ul>
+    <li><a href="#apropos">À propos</a></li>
+    <li><a href="#travaux">Travaux</a></li>
+    <li><a href="#securite">Sécurité</a></li>
+    <li><a href="#supervision">Supervision</a></li>
+    <li><a href="#eauvive">Eau Vive</a></li>
+  </ul>
+  <div class="nav-right">
+    <button id="theme-toggle" aria-label="Basculer le thème">☀️</button>
+    <a class="btn btn-primary btn-sm" href="#contact">Me contacter</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="pill"><span class="dot"></span>disponible — alternance cybersécurité &amp; cloud</span>
+    <h1>Brundon Ewanye</h1>
+    <p class="role">Administrateur d'infrastructures sécurisées — DevSecOps junior</p>
+    <p class="lead">Étudiant en Bachelor 3 Administration d'infrastructures sécurisées à l'IPSSI, j'intègre en novembre 2026 un Mastère Cybersécurité &amp; Cloud en alternance. Je recherche une entreprise où mettre en pratique mes compétences en infrastructure, sécurité et automatisation.</p>
+    <ul class="facts">
+      <li>📍 Île-de-France · mobilité nationale</li>
+      <li>🎓 Bachelor 3 → Mastère dès le 9 nov. 2026</li>
+      <li>📆 3 semaines en entreprise, 1 semaine à l'école</li>
+    </ul>
+    <div class="cta">
+      <a class="btn btn-light" href="#travaux">Voir mes travaux</a>
+      <a class="btn btn-glass" href="#securite">Ma sécurité en production</a>
+      <a class="btn btn-glass" href="https://www.linkedin.com/in/brundon-ewanye-33623b2b7" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-glass" href="https://github.com/brundon-ewanye" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-glass" href="CV-Brundon-Ewanye.pdf" target="_blank" rel="noopener">Mon CV</a>
+    </div>
+    <a class="docker-badge" href="#deploiement">🐳 Conteneurisé avec Docker</a>
+    <div class="term">
+      <div class="term-bar"><i></i><i></i><i></i><span>brundon@prod01: ~</span></div>
+<pre class="term-body"><span class="p">$</span> <span class="c">whoami</span>
+brundon.ewanye — administrateur infra sécurisée
+<span class="p">$</span> <span class="c">cat status.txt</span>
+<span class="ok">●</span> disponible pour une alternance dès le 9 nov. 2026
+<span class="p">$</span> <span class="c">ls securite/</span>
+ssh-par-cle  en-tetes-A+  modsecurity  crowdsec</pre>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="card" id="apropos">
+    <div class="card-head"><span class="ico">👋</span><h2>À propos</h2></div>
+    <img class="portrait" src="photo-brundon.jpg" alt="Portrait de Brundon Ewanye" width="140" height="140">
+    <p>Stagiaire en administration d'infrastructures sécurisées (AWOUI × LeGuideInfo), je rassemble ici mes travaux : du poste de travail jusqu'à une production durcie, que j'ai ensuite attaquée moi-même pour vérifier qu'elle tient.</p>
+    <p class="muted">Curieux d'intégrer la sécurité au plus tôt dans le cycle de vie des systèmes : infrastructure as code, conteneurisation, supervision et bonnes pratiques réseau.</p>
+    <div class="tags">
+      <span class="tag">Linux (Debian)</span><span class="tag">nginx</span><span class="tag">Docker</span><span class="tag">Ansible</span>
+      <span class="tag">Git</span><span class="tag">NetBird / VPN</span><span class="tag">ModSecurity</span><span class="tag">CrowdSec</span><span class="tag">Prometheus / Grafana</span>
+    </div>
+  </section>
+
+  <section class="card" id="parcours">
+    <div class="card-head"><span class="ico">🧭</span><h2>Parcours</h2></div>
+    <div class="timeline">
+      <div class="entry">
+        <h3>Stage — Administration d'infrastructures sécurisées</h3>
+        <div class="when">AWOUI × LeGuideInfo · Septembre 2026 — en cours</div>
+      </div>
+      <div class="entry">
+        <h3>Stage — DevSecOps</h3>
+        <div class="when">Express Daryline, Villepinte · Janv. — juin 2026</div>
+      </div>
+      <div class="entry">
+        <h3>Stage — Support IT / Infrastructure &amp; Sécurité</h3>
+        <div class="when">CCA Bank, Douala (Cameroun) · Mars — août 2025</div>
+      </div>
+      <div class="entry">
+        <h3>Bachelor 3 — Administration d'infrastructures sécurisées</h3>
+        <div class="when">École IPSSI · Déc. 2025 — déc. 2026</div>
+      </div>
+      <div class="entry">
+        <h3>Licence professionnelle Réseau &amp; Sécurité</h3>
+        <div class="when">EST LASALLE · Nov. 2024 — août 2025</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="competences">
+    <div class="card-head"><span class="ico">🧰</span><h2>Compétences</h2></div>
+    <div class="group"><h3>Système</h3>
+      <div class="tags"><span class="tag">Linux (Debian)</span><span class="tag">Administration serveur</span><span class="tag">Cron</span></div>
+    </div>
+    <div class="group"><h3>Réseau</h3>
+      <div class="tags"><span class="tag">VPN / NetBird</span><span class="tag">Pare-feu (UFW)</span><span class="tag">nginx</span><span class="tag">HTTPS / Let's Encrypt</span></div>
+    </div>
+    <div class="group"><h3>Automatisation &amp; conteneurs</h3>
+      <div class="tags"><span class="tag">Docker / Compose</span><span class="tag">Ansible</span><span class="tag">Git / flux par branche</span></div>
+    </div>
+    <div class="group"><h3>Sécurité</h3>
+      <div class="tags"><span class="tag">SSH par clé</span><span class="tag">En-têtes HTTP / CSP</span><span class="tag">ModSecurity (OWASP CRS)</span><span class="tag">CrowdSec</span><span class="tag">Gestion des secrets</span></div>
+    </div>
+    <div class="group"><h3>Supervision</h3>
+      <div class="tags"><span class="tag">Prometheus / Grafana</span><span class="tag">Blackbox Exporter</span><span class="tag">ntfy</span><span class="tag learning">Alertmanager (en cours)</span></div>
+    </div>
+  </section>
+
+  <section class="card" id="travaux">
+    <div class="card-head"><span class="ico">🚀</span><h2>Mes travaux</h2></div>
+    <p class="muted">Neuf étapes progressives du stage, du poste de travail à une production sécurisée et testée.</p>
+    <div class="jobs">
+
+      <article class="job feat">
+        <span class="status">terminé · le plus récent</span>
+        <h3>Job 09 — Sécurisation de la production</h3>
+        <ul>
+          <li>Accès administrateur durci : SSH par clé uniquement, root interdit, réseau privé seulement</li>
+          <li>En-têtes de sécurité (HSTS, CSP) : note A+ sur securityheaders.com</li>
+          <li>Pare-feu applicatif ModSecurity (OWASP CRS) en blocage, et CrowdSec qui bannit les attaquants</li>
+          <li>Défenses éprouvées par mes propres attaques, avec les erreurs rencontrées</li>
+        </ul>
+        <div class="tags"><span class="tag">SSH</span><span class="tag">ModSecurity</span><span class="tag">CrowdSec</span><span class="tag">CSP</span></div>
+        <a class="more" href="#securite">↳ voir la section sécurité</a>
+      </article>
+
+      <article class="job">
+        <span class="status">terminé</span>
+        <h3>Job 01 — Poste de travail</h3>
+        <ul>
+          <li>Debian à jour, VPN NetBird connecté à l'overlay privé</li>
+          <li>Forge Git configurée, stack Ansible / Docker installée</li>
+        </ul>
+        <div class="tags"><span class="tag">Debian</span><span class="tag">NetBird</span><span class="tag">Git</span></div>
+        <a class="more" href="https://forge.awoui.com/kevinewanye/Stage-2026">↳ voir sur la forge</a>
+      </article>
+
+      <article class="job">
+        <span class="status">terminé</span>
+        <h3>Job 02 — Portfolio en local</h3>
+        <ul>
+          <li>Portfolio personnel en HTML, servi par nginx sur un port dédié</li>
+          <li>Versionné sur la forge</li>
+        </ul>
+        <div class="tags"><span class="tag">HTML/CSS</span><span class="tag">nginx</span></div>
+        <a class="more" href="https://forge.awoui.com/kevinewanye/Stage-2026/src/branch/main/portfolio/brundon">↳ voir sur la forge</a>
+      </article>
+
+      <article class="job">
+        <span class="status">terminé</span>
+        <h3>Job 03 — Conteneurisation</h3>
+        <ul>
+          <li>Dockerfile multi-stage (builder alpine, image finale nginx:alpine)</li>
+          <li>docker-compose.yml avec healthcheck, publié sur le port 2026</li>
+        </ul>
+        <div class="tags"><span class="tag">Docker</span><span class="tag">Compose</span></div>
+        <a class="more" href="https://forge.awoui.com/kevinewanye/Stage-2026">↳ voir sur la forge</a>
+      </article>
+
+      <article class="job">
+        <span class="status">terminé</span>
+        <h3>Job 04 — Déploiement automatisé</h3>
+        <ul>
+          <li>Playbook Ansible idempotent : inventaire et tâches déclaratives</li>
+          <li>Un second lancement renvoie <code>changed=0</code></li>
+          <li>Test de résilience : page supprimée puis restaurée en une commande</li>
+        </ul>
+        <div class="tags"><span class="tag">Ansible</span><span class="tag">YAML</span></div>
+        <a class="more" href="https://forge.awoui.com/kevinewanye/Stage-2026">↳ voir sur la forge</a>
+      </article>
+
+      <article class="job">
+        <span class="status">terminé</span>
+        <h3>Job 05 — Publication en ligne</h3>
+        <ul>
+          <li>Portfolio publié sur awoui.com/@brundon via l'éditeur AWOUI</li>
+          <li>Servi en HTTPS</li>
+        </ul>
+        <div class="tags"><span class="tag">Publication</span><span class="tag">HTTPS</span></div>
+        <a class="more" href="https://awoui.com/@brundon">↳ voir la page</a>
+      </article>
+
+      <article class="job">
+        <span class="status">terminé</span>
+        <h3>Job 06 — Sécurisation du poste et du dépôt</h3>
+        <ul>
+          <li>Pare-feu UFW strict (deny incoming / allow outgoing), mises à jour automatiques</li>
+          <li>Audit du dépôt (fichiers et historique) et <code>.gitignore</code> pour les secrets</li>
+          <li>Flux Git par branche et demande de fusion relue, plus de push direct sur <code>main</code></li>
+        </ul>
+        <div class="tags"><span class="tag">UFW</span><span class="tag">Git flow</span></div>
+        <a class="more" href="https://forge.awoui.com/kevinewanye/Stage-2026">↳ voir sur la forge</a>
+      </article>
+
+      <article class="job">
+        <span class="status">terminé</span>
+        <h3>Job 07 — Supervision</h3>
+        <ul>
+          <li>Sonde HTTP planifiée par cron, alerte automatique via ntfy</li>
+          <li>Pile Blackbox / Prometheus / Grafana avec tableau de bord</li>
+        </ul>
+        <div class="tags"><span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">ntfy</span></div>
+        <a class="more" href="#supervision">↳ voir le tableau de bord</a>
+      </article>
+
+      <article class="job">
+        <span class="status">terminé</span>
+        <h3>Job 08 — Le portfolio en production</h3>
+        <ul>
+          <li>Serveur Debian + nginx dédié, nom de domaine pointé en DNS</li>
+          <li>Certificat HTTPS Let's Encrypt, déploiement rejouable et versionné</li>
+        </ul>
+        <div class="tags"><span class="tag">nginx</span><span class="tag">DNS</span><span class="tag">Let's Encrypt</span></div>
+        <a class="more" href="https://forge.awoui.com/kevinewanye/Stage-2026/src/branch/main/portfolio/brundon">↳ voir sur la forge</a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="card" id="securite">
+    <div class="card-head"><span class="ico">🛡️</span><h2>Sécurité de ma production</h2></div>
+    <p>Une requête doit franchir plusieurs couches avant d'atteindre le site, et l'administration n'a qu'une seule porte.</p>
+    <ol class="layers">
+      <li><div><strong>Accès administrateur</strong><span>SSH par clé uniquement : pas de mot de passe, connexion en root interdite, liste de comptes autorisés. Joignable seulement par le réseau privé (VPN).</span></div></li>
+      <li><div><strong>Navigateur</strong><span>HTTPS imposé pendant un an (HSTS), politique CSP limitant les scripts à ceux que j'autorise, version du serveur masquée. Note A+ sur securityheaders.com.</span></div></li>
+      <li><div><strong>Requêtes</strong><span>Pare-feu applicatif ModSecurity avec 914 règles OWASP : au-delà du seuil de 5 points, la requête reçoit un refus 403.</span></div></li>
+      <li><div><strong>Comportement</strong><span>CrowdSec repère les attaquants et bannit leur adresse pendant 4 heures. Le réseau privé est exempté.</span></div></li>
+    </ol>
+    <p class="muted" style="margin-top:1rem;">Tout est versionné dans le dépôt, sans secret, et livré par une demande de fusion.</p>
+  </section>
+
+  <section class="card" id="architecture">
+    <div class="card-head"><span class="ico">🗺️</span><h2>Comment ma production est construite</h2></div>
+    <p>Le chiffrement HTTPS se fait sur mon serveur : le front de la plateforme ne fait qu'aiguiller la connexion sans pouvoir la lire. Chaque requête franchit quatre couches avant d'atteindre la page.</p>
+    <div class="figure">
+      <img src="architecture-prod.svg" alt="Schéma : visiteur, front de la plateforme, puis sur mon serveur nginx, ModSecurity, CrowdSec et le portfolio ; administration par VPN et SSH par clé">
+    </div>
+  </section>
+
+  <section class="card" id="preuves">
+    <div class="card-head"><span class="ico">📸</span><h2>Preuves en production</h2></div>
+    <div class="proofs">
+      <figure><a href="securityheaders-a-plus.png" target="_blank" rel="noopener"><img src="securityheaders-a-plus.png" alt="Note A+ sur securityheaders.com"></a><figcaption>Note A+ sur securityheaders.com</figcaption></figure>
+      <figure><a href="modsecurity-403.png" target="_blank" rel="noopener"><img src="modsecurity-403.png" alt="Page 403 renvoyée par le pare-feu applicatif"></a><figcaption>Une attaque bloquée par ModSecurity (403)</figcaption></figure>
+      <figure><a href="crowdsec-banni.png" target="_blank" rel="noopener"><img src="crowdsec-banni.png" alt="Page CrowdSec Access Forbidden sur un téléphone banni"></a><figcaption>Mon téléphone banni par CrowdSec</figcaption></figure>
+      <figure><a href="crowdsec-alertes.png" target="_blank" rel="noopener"><img src="crowdsec-alertes.png" alt="Alertes CrowdSec côté serveur"></a><figcaption>Les alertes vues côté serveur</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="card" id="tests">
+    <div class="card-head"><span class="ico">🎯</span><h2>J'ai testé mes propres défenses</h2></div>
+    <p>Plutôt que de supposer mon serveur sûr, j'ai attaqué mon propre site et mon propre accès, un test à la fois.</p>
+
+    <h3>1. Pare-feu applicatif : l'attaque est bloquée, le visiteur préservé</h3>
+<pre class="code">?fichier=/etc/passwd          -&gt; <span class="ok">403</span>  <span class="d">(lecture de fichier système)</span>
+?q=&lt;script&gt;alert(1)...        -&gt; <span class="ok">403</span>  <span class="d">(injection de script)</span>
+?id=1' OR '1'='1              -&gt; <span class="ok">403</span>  <span class="d">(injection SQL)</span>
+User-Agent: Nikto             -&gt; <span class="ok">403</span>  <span class="d">(scanner connu)</span>
+visite normale                -&gt; <span class="ok">200</span>  <span class="d">(acceptée)</span>
+
+[id 932160] Remote Command Execution: Unix Shell Code Found
+[id 949110] score cumulé 30, seuil de blocage 5 -&gt; refus</pre>
+
+    <h3>2. Accès administrateur : rien à deviner</h3>
+    <p>Mot de passe forcé, compte « root », ancien port : trois refus. Seule ma clé, par le réseau privé, ouvre la porte.</p>
+
+    <h3>3. Le videur : de la détection au bannissement</h3>
+    <p>Je me suis banni moi-même 2 minutes (403, puis 200 après la levée). Puis le vrai test de bout en bout : mon téléphone en 4G a lancé une fausse attaque, reçu le 403, puis la page « CrowdSec Access Forbidden » pour toutes les visites suivantes. Ban levé ensuite à la main.</p>
+
+    <h3>4. Ce que ces essais m'ont appris</h3>
+    <ul class="lessons">
+      <li><strong>Un test peut me bannir moi-même :</strong> mes premières attaques lancées depuis le serveur ont banni l'adresse du serveur. Depuis, je teste depuis un poste extérieur et je garde la commande de levée de ban sous la main.</li>
+      <li><strong>Une règle d'accès mal écrite m'a coupé le terminal de secours :</strong> j'avais confondu l'adresse du client et celle du serveur dans la liste des comptes autorisés. Corrigé depuis la console d'administration de la plateforme. Leçon : tester la nouvelle porte avant de fermer l'ancienne.</li>
+      <li><strong>Le navigateur peut mentir :</strong> une page déjà visitée restait affichée depuis son cache alors que le ban était actif. Les journaux du serveur, eux, ne mentent pas.</li>
+      <li><strong>Limite connue :</strong> le réseau privé est exempté de bannissement, pour ne jamais me couper de mon propre serveur. Si un poste de ce réseau était compromis, CrowdSec ne le bannirait pas.</li>
+      <li><strong>Mon pare-feu a coupé mes propres images :</strong> ModSecurity analysait aussi les réponses du serveur et tronquait les images les plus lourdes (règle 959100, « Outbound Anomaly Score »). Le journal d'erreurs m'a donné la cause. Comme le site est statique, j'ai retiré cette seule règle de blocage des réponses : les attaques sur les requêtes reçoivent toujours un 403.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="supervision">
+    <div class="card-head"><span class="ico">📡</span><h2>Supervision</h2></div>
+    <p>Le site est surveillé en continu par une sonde HTTP planifiée (cron), qui journalise son état et déclenche une alerte en temps réel (ntfy) si le site ne répond plus.</p>
+    <p>Une pile d'observabilité (Blackbox Exporter, Prometheus, Grafana) collecte et affiche l'historique de disponibilité :</p>
+    <a href="dashboard-supervision.jpg" target="_blank" rel="noopener"><img class="screenshot" src="dashboard-supervision.jpg" alt="Tableau de bord de supervision Grafana"></a>
+  </section>
+
+  <section class="card" id="deploiement">
+    <div class="card-head"><span class="ico">⚙️</span><h2>Comment mon site se déploie</h2></div>
+    <p>Ce portfolio est lui-même un projet d'infrastructure. Il existe sous trois formes : un conteneur Docker multi-stage avec healthcheck (Job 03), un playbook Ansible idempotent qui le redéploie à l'identique (Job 04), et la production sur nginx avec domaine et HTTPS (Jobs 08 et 09).</p>
+    <p>Chaque changement passe par une branche et une demande de fusion relue, jamais par un push direct sur <code>main</code>.</p>
+    <div class="contact-actions">
+      <a class="btn btn-outline" href="https://forge.awoui.com/kevinewanye/Stage-2026/src/branch/main/portfolio/brundon/index.html">Voir le code source sur la forge</a>
+    </div>
+  </section>
+
+  <section class="card" id="eauvive">
+    <div class="card-head"><span class="ico">🌊</span><h2>Agenda associatif — Eau Vive Boulogne</h2></div>
+    <p class="muted">Contribution à un projet collectif : l'agenda événementiel de l'association Eau Vive Boulogne, en parallèle du stage individuel.</p>
+    <span class="badge-team">Projet d'équipe · Bloc 13</span>
+    <h3 style="margin-top:.2rem;">Bloc 13 · RGPD (mon bloc)</h3>
+    <p>Mise en conformité RGPD de l'agenda : pages Mentions légales et Politique de confidentialité, livrées par le flux Git standard (branche + demande de fusion) et fusionnées sur main.</p>
+    <div class="tags"><span class="tag">RGPD</span><span class="tag">Conformité</span><span class="tag">HTML/CSS</span><span class="tag">Travail d'équipe</span></div>
+    <div class="contact-actions">
+      <a class="btn btn-outline" href="https://forge.awoui.com/contact.awoui/agenda-associatif">Voir le dépôt sur la forge</a>
+    </div>
+  </section>
+
+  <section class="card" id="contact">
+    <div class="card-head"><span class="ico">✉️</span><h2>Contact</h2></div>
+    <p>Disponible pour une alternance en cybersécurité &amp; cloud, à partir du 9 novembre 2026. N'hésitez pas à me contacter.</p>
+    <div class="contact-actions">
+      <a class="btn btn-primary" href="mailto:kevinewanye@gmail.com">✉️ Envoyer un e-mail</a>
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/brundon-ewanye-33623b2b7" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-outline" href="https://github.com/brundon-ewanye" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-outline" href="CV-Brundon-Ewanye.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
+    </div>
+    <p class="where">kevinewanye@gmail.com · Île-de-France · mobilité nationale</p>
+  </section>
+
+</main>
+
+<footer>
+  Brundon Ewanye · Portfolio de stage 2026, AWOUI × LeGuideInfo
+</footer>
+
+<a href="#top" class="back-to-top" aria-label="Retour en haut">↑</a>
+
+<script>
+  document.documentElement.classList.add("js-ready");
+  var sections = document.querySelectorAll("section");
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  sections.forEach(function(s) { observer.observe(s); });
+  setTimeout(function() {
+    sections.forEach(function(s) { s.classList.add("visible"); });
+  }, 2000);
+  var toggle = document.getElementById("theme-toggle");
+  var root = document.documentElement;
+  var saved = localStorage.getItem("theme");
+  if (saved === "light") { root.removeAttribute("data-theme"); toggle.textContent = "🌙"; }
+  else if (saved === "dark") { root.setAttribute("data-theme", "dark"); toggle.textContent = "☀️"; }
+  toggle.addEventListener("click", function() {
+    var current = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+    var next = current === "dark" ? "light" : "dark";
+    if (next === "light") { root.removeAttribute("data-theme"); } else { root.setAttribute("data-theme", "dark"); }
+    localStorage.setItem("theme", next);
+    toggle.textContent = next === "dark" ? "☀️" : "🌙";
+  });
+
+  // ===== Cartes Réalisations dépliables =====
+  document.querySelectorAll(".project-card.expandable").forEach(function (card) {
+    function toggle() { card.classList.toggle("open"); }
+    card.addEventListener("click", function (e) {
+      if (e.target.closest("a")) return; // ne pas intercepter le lien "voir sur la forge"
+      toggle();
+    });
+    card.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
+    });
+  });
+
+  // ===== Carrousel Jobs 1-8 =====
+  (function () {
+    var track = document.getElementById("carousel-track");
+    var dotsWrap = document.getElementById("carousel-dots");
+    var prevBtn = document.getElementById("carousel-prev");
+    var nextBtn = document.getElementById("carousel-next");
+    var carousel = document.getElementById("job-carousel");
+    if (!track) return;
+
+    var slides = Array.prototype.slice.call(track.children);
+    var index = 0;
+
+    slides.forEach(function (_, i) {
+      var dot = document.createElement("button");
+      dot.className = "carousel-dot";
+      dot.setAttribute("aria-label", "Aller au Job " + (i + 1));
+      dot.addEventListener("click", function () { goTo(i); });
+      dotsWrap.appendChild(dot);
+    });
+    var dots = Array.prototype.slice.call(dotsWrap.children);
+
+    function update() {
+      track.style.transform = "translateX(-" + (index * 100) + "%)";
+      dots.forEach(function (d, i) { d.classList.toggle("active", i === index); });
+      prevBtn.disabled = index === 0;
+      nextBtn.disabled = index === slides.length - 1;
+    }
+    function goTo(i) {
+      index = Math.max(0, Math.min(slides.length - 1, i));
+      update();
+    }
+
+    prevBtn.addEventListener("click", function () { goTo(index - 1); });
+    nextBtn.addEventListener("click", function () { goTo(index + 1); });
+
+    carousel.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") goTo(index + 1);
+      if (e.key === "ArrowLeft") goTo(index - 1);
+    });
+    carousel.setAttribute("tabindex", "0");
+
+    var startX = null;
+    track.addEventListener("touchstart", function (e) { startX = e.touches[0].clientX; }, { passive: true });
+    track.addEventListener("touchend", function (e) {
+      if (startX === null) return;
+      var diff = e.changedTouches[0].clientX - startX;
+      if (diff > 40) goTo(index - 1);
+      else if (diff < -40) goTo(index + 1);
+      startX = null;
+    });
+
+    update();
+  })();
+</script>
+
+</body>
+</html>
